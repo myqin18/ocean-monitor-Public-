@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蓝哨海洋监测系统</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="tag">Blue Sentinel Ocean Monitor</p>
+      <h1>🌊 蓝哨海洋监测系统</h1>
+      <p>面向近海水质、设备状态与报警信息的前端演示平台</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>实时水质数据</h2>
+        <p>水温：<strong><span id="temp">--</span> ℃</strong></p>
+        <p>浊度：<strong><span id="turbidity">--</span> NTU</strong></p>
+        <p>盐度：<strong><span id="salinity">--</span> PSU</strong></p>
+      </div>
+
+      <div class="card">
+        <h2>设备状态</h2>
+        <p>设备编号：<strong>buoy_001</strong></p>
+        <p>在线状态：<strong class="online">● 在线</strong></p>
+        <p>电量：<strong><span id="battery">--</span>%</strong></p>
+        <p>更新时间：<strong><span id="time">--</span></strong></p>
+      </div>
+
+      <div class="card wide">
+        <h2>报警记录</h2>
+        <ul id="alarmList"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
